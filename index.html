@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Baiona Simulator</title>
   <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-DgsYMILt.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-C9yK19zy.css">
+  <script type="module" crossorigin src="./assets/index-Cjf_kumf.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-xXa4SDOF.css">
 </head>
 <body>
   <div id="ayuda">Cargando Baiona…</div>
@@ -17,22 +17,46 @@
   <div id="noticias" role="status"></div>
   <div id="menu" hidden>
     <div class="tarjeta">
-      <h1>Baiona Simulator</h1>
-      <fieldset id="ficha">
-        <label for="nombre">Tu nombre</label>
-        <input id="nombre" maxlength="14" placeholder="Uki" autocomplete="off">
-        <span>Tu ropa</span>
-        <div id="ropas"></div>
-      </fieldset>
-      <button id="solo" type="button">Jugar solo</button>
-      <button id="crear" type="button">Crear una sala</button>
-      <form id="unirse">
-        <input id="codigo" maxlength="5" placeholder="Código" aria-label="Código de la sala" autocomplete="off" spellcheck="false">
-        <button id="entrar">Entrar</button>
-      </form>
-      <button id="salir" type="button" hidden>Salir de la sala</button>
-      <p id="estado" role="alert"></p>
-      <p class="nota">Juega en salas solo con gente de confianza: los ordenadores se conectan entre sí y pueden ver la dirección IP de los demás.</p>
+      <h1 id="titulo">Baiona Simulator</h1>
+      <div class="muneco">
+        <canvas id="retrato" aria-label="Tu personaje. Arrastra para girarlo."></canvas>
+        <div id="fichaInicio">
+          <b id="nombreActivo"></b>
+          <button id="cambiar" type="button">Personalizar</button>
+          <div class="par"><button id="duplicar" type="button" class="suave">Duplicar</button><button id="borrar" type="button" class="suave">Borrar</button></div>
+        </div>
+        <form id="fichaEditor" hidden>
+          <label for="nombre">Nombre</label>
+          <input id="nombre" maxlength="14" placeholder="El que tú quieras" autocomplete="off">
+          <div class="par"><button id="azar" type="button" class="suave">Al azar</button><button id="deshacer" type="button" class="suave">Deshacer</button></div>
+        </form>
+      </div>
+      <section id="inicio">
+        <h2>Tus personajes</h2>
+        <div id="lista" class="vecinos"></div>
+        <button id="nuevo" type="button" class="suave">+ Personaje nuevo</button>
+        <p id="enSala" class="nota" hidden>Para cambiar de personaje, sal antes de la sala.</p>
+        <button id="solo" type="button">Jugar solo</button>
+        <button id="crear" type="button">Crear una sala</button>
+        <form id="unirse">
+          <input id="codigo" maxlength="5" placeholder="Código" aria-label="Código de la sala" autocomplete="off" spellcheck="false">
+          <button id="entrar">Entrar</button>
+        </form>
+        <button id="salir" type="button" hidden>Salir de la sala</button>
+        <p id="estado" role="alert"></p>
+        <p class="nota">Los personajes se guardan en este navegador. Juega en salas solo con gente de confianza: los ordenadores se conectan entre sí y pueden ver la dirección IP de los demás.</p>
+      </section>
+      <section id="plantillas" hidden>
+        <h2>¿De quién partimos?</h2>
+        <div id="moldes" class="vecinos"></div>
+        <button id="volver" type="button" class="suave">Volver</button>
+      </section>
+      <section id="editor" hidden>
+        <div id="pestanas" role="tablist" aria-label="Qué quieres cambiar"></div>
+        <div id="controles" role="tabpanel" tabindex="-1"></div>
+        <p id="avisoEditor" role="alert"></p>
+        <div class="par"><button id="cancelar" type="button" class="suave">Cancelar</button><button id="guardar" type="button">Guardar</button></div>
+      </section>
     </div>
   </div>
   <div id="creditos">
