@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baiona Simulator</title>
+  <link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index-C-NjV1Bv.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DgD5_cAM.css">
+</head>
+<body>
+  <div id="ayuda">Cargando Baiona…</div>
+  <div id="aviso"></div>
+  <div id="velocidad" hidden></div>
+  <div id="sala"></div>
+  <div id="noticias" role="status"></div>
+  <div id="menu" hidden>
+    <div class="tarjeta">
+      <h1>Baiona Simulator</h1>
+      <fieldset id="ficha">
+        <label for="nombre">Tu nombre</label>
+        <input id="nombre" maxlength="14" placeholder="Uki" autocomplete="off">
+        <span>Tu ropa</span>
+        <div id="ropas"></div>
+      </fieldset>
+      <button id="solo" type="button">Jugar solo</button>
+      <button id="crear" type="button">Crear una sala</button>
+      <form id="unirse">
+        <input id="codigo" maxlength="5" placeholder="Código" aria-label="Código de la sala" autocomplete="off" spellcheck="false">
+        <button id="entrar">Entrar</button>
+      </form>
+      <button id="salir" type="button" hidden>Salir de la sala</button>
+      <p id="estado" role="alert"></p>
+      <p class="nota">Juega en salas solo con gente de confianza: los ordenadores se conectan entre sí y pueden ver la dirección IP de los demás.</p>
+    </div>
+  </div>
+  <div id="creditos">
+    <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a><br>
+    Edificios: elaboración propia con datos de la Dirección General del Catastro
+  </div>
+</body>
+</html>
