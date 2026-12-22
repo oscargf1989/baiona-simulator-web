@@ -12,7 +12,12 @@
   Los datos están transformados para un videojuego: no son cartografía catastral ni tienen validez oficial.
   La licencia no permite publicar los datos originales, por eso `datos-originales/` no se sube al repositorio.
 
-Los colores, tejados, ventanas y puertas son inventados y no reflejan los edificios reales.
+- **Árboles, zonas verdes y color aproximado de los tejados:** obra derivada de PNOA y LiDAR-PNOA,
+  CC BY 4.0 scne.es (Instituto Geográfico Nacional). <https://www.scne.es>
+
+Los colores de las fachadas, las ventanas, las puertas y los comercios son inventados: no reflejan edificios
+ni negocios reales. Los monumentos están modelados a mano mirando fotografías públicas (sobre todo de
+Wikimedia Commons), que solo sirvieron de referencia: el juego no contiene ninguna.
 
 ## Programas
 
